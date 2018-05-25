@@ -1,2 +1,6 @@
-Welcome to the sharepoint-addon wiki!  
-[[/images/coding-area-with-quick-menu.png|Inline Coding Area]]
+Here is the Wiki, for all the features of the SharePoint Add-On. 
+
+## Overview
+
+- [[Features list]]
+- [[Shortcuts]]
