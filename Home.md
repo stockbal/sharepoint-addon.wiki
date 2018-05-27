@@ -1,4 +1,4 @@
-Here is the Wiki, for all the features of the SharePoint Add-On. 
+Documentation on how to use the Add-On in a Wiki page.
 
 **Overview**
 
