@@ -11,12 +11,12 @@ Shortcut|Performed Action
 
 ### Shortcuts to interact with page content during edit mode
 - `Ctrl+Enter`  
-Inside `Blockquotes`, `Alerts` and `Block Coding Areas` it creates a new paragraph **after** the container  
-Inside `Inline Coding Areas` it positions the cursor **after** the coding area
+Inside `Blockquotes`, `Alerts` and `Block Coding Areas` it creates a new paragraph **after** the container.  
+Inside `Inline Coding Areas` it positions the cursor **after** the coding area.
 
 - `Ctrl+Shift+Enter`  
-Inside `Blockquotes`, `Alerts` and `Block Coding Areas` it creates a new paragraph **before** the container  
-Inside `Inline Coding Areas` it positions the cursor **before** the coding area
+Inside `Blockquotes`, `Alerts` and `Block Coding Areas` it creates a new paragraph **before** the container.  
+Inside `Inline Coding Areas` it positions the cursor **before** the coding area.
 
 
 ### Shortcuts to interact with Add-On features
