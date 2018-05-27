@@ -1,8 +1,7 @@
 Documentation on how to use the Add-On in a Wiki page.
 
+### For Users
 **Overview**
 
-- [[Feature list]]
-- [[Configuration Menu]]
-- [[Theming]]
+- [[Feature List]]
 - [[Shortcuts]]
