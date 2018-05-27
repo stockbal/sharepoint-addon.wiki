@@ -27,6 +27,8 @@ Shortcut|Performed Action
 `Alt+Shift+T`    |Toggle Table of Contents
 
 ### Shortcuts to change Font size (if custom theme is active)
+Shortcut|Performed Action
+--------|----------------
 `Alt+Shift+Plus`    |Increase base font size of page
 `Alt+Shift+Minus`    |Decrease base font size of page
 `Alt+Shift+Zero`    |Set base font size to the default value
