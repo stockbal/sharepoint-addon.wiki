@@ -7,4 +7,4 @@ Here is the full list of the feature that the Add-On supplies to a SharePoint's 
   - [[Coding Snippets]]
 - [[Formatting Options]]
 - [[Fullscreen Image Overlays]]
-- Theming support
+- [[Theming support]]
