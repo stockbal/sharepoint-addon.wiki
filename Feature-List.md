@@ -5,6 +5,7 @@ Here is the full list of the feature that the Add-On supplies to a SharePoint's 
   - [[Alerts|Create Alerts]]
   - [[Blockquotes|Create Blockquotes]]
   - [[Coding Snippets]]
+  - [[Insert ADT Links]]
 - [[Formatting Options]]
 - [[Fullscreen Image Overlays]]
 - [[Theming support]]
