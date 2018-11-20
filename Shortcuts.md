@@ -5,6 +5,7 @@ Shortcut|Performed Action
 --------|----------------
 `Ctrl+E`    |Go into edit mode
 `Ctrl+S`    |Save changes
+`Ctrl+Alt+S` |Save changes and continue editing
 `Ctrl+Q`    |Quit editing of page
 `Ctrl+Alt+E`|View/Edit source code of page
 `Ctrl+F11`|Concentrate on content (on/off)
