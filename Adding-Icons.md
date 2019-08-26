@@ -5,6 +5,9 @@ the add on inserts an area into the wiki page where you can specify which icon s
 structured in the following way:
   
 `[<regular|solid|brand>:<Name of the icon>(:<size>)?]` 
+1) The type of the icon. Either `regular`, `solid` or `brand`
+2) The name of the icon
+3) Optional definition of icon size
 
 For a list of every available icon please visit the following Website: [FontAwesome Icons](https://fontawesome.com/icons?d=gallery&m=free)
 
